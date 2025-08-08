@@ -131,7 +131,7 @@ export default function StudentView() {
   return (
     <div className="max-w-3xl mx-auto">
       <div className="text-center mb-8">
-        <h1 className="text-3xl font-bold text-gray-900 mb-2">Chào mừng hội viên YBA Thủ Đức và Khách Mời</h1>
+        <h1 className="text-3xl font-bold text-gray-900 mb-2">Chào mừng hội viên IPTA và Khách Mời</h1>
         <p className="text-gray-600">Nhập ID phiên để xem nội dung.</p>
       </div>
 
